@@ -5,8 +5,8 @@ import 'api_service.dart';
 void main() async {
   PostModel createdPost = await apiService.createPost(
     userId: 1,
-    title: 'Title one',
-    body: 'Body one',
+    title: 'Title 1',
+    body: 'Body 1',
   );
   print(createdPost);
 
