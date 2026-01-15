@@ -16,7 +16,7 @@ void main() {
   // Division "Divide two numbers"
   print('The value of $num1 / $num2 is ${num1 / num2}');
 
-  // Integer diivision
+  // Integer division
   print('The value of $num1 ~/ $num2 is ${num1 ~/ num2}');
 
   // Remainder (modulo)
