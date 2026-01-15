@@ -1,0 +1,8 @@
+/*
+Print a pyramid pattern:
+
+   *
+  ***
+ *****
+*******
+*/
